@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Développeur Web</title>
+    <script src="config.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@100;200;300;400;500;600;700;800;900&family=Geist:wght@100;200;300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@100;200;300;400;500;600;700&family=IBM+Plex+Sans:wght@100;200;300;400;500;600;700&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="mobile-menu.js"></script>
+</head>
+<body>
+    <div class="export-wrapper">
+        <div class="container">
+            <!-- Navigation -->
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="avatar-circle">
+                        <img src="photo_large.jpeg" alt="Photo de profil" class="avatar-img">
+                    </div>
+                    <span>UrielDev</span>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <iconify-icon icon="lucide:menu" class="menu-icon"></iconify-icon>
+                </button>
+                <div class="nav-links" id="navLinks">
+                    <a href="#skills" class="nav-item">Compétences</a>
+                    <a href="#projects" class="nav-item">Projets</a>
+                    <a href="#experience" class="nav-item">Expérience</a>
+                </div>
+                <div class="nav-actions">
+                    <div class="theme-toggle" id="themeToggle">
+                        <iconify-icon icon="lucide:sun" class="theme-icon sun-icon" style="font-size: 18px"></iconify-icon>
+                        <iconify-icon icon="lucide:moon" class="theme-icon moon-icon" style="font-size: 18px"></iconify-icon>
+                    </div>
+                    <div class="btn btn-primary">
+                        <iconify-icon icon="lucide:mail" style="font-size: 16px; margin-right: 8px"></iconify-icon>
+                        Me contacter
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <div class="code-badge">git commit -m "Hello World 🚀"</div>
+                    <h1>
+                        Développeur Web, Réseaux et IT Support Creative.
+                    </h1>
+                    <p>
+                        Je conçois des applications web performantes, scalables et
+                        centrées sur l'expérience utilisateur. Spécialisé en React,
+                        Node.js et architectures modernes.
+                    </p>
+                    <div class="hero-buttons">
+                        <div class="btn btn-primary">Voir mes projets</div>
+                        <div class="btn btn-outline" onclick="window.open('https://github.com/innocentdjolo12-alt', '_blank')">
+                            <iconify-icon icon="lucide:github" style="font-size: 18px; margin-right: 8px"></iconify-icon>
+                            GitHub
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="https://storage.googleapis.com/banani-generated-images/generated-images/78cc6d99-f66a-4d23-8a7d-e2d585490ce0.jpg" class="hero-image" alt="Coding Setup">
+
+                    <!-- Floating Tech Badges -->
+                    <div class="tech-pill" style="top: 20px; left: -20px">
+                        <iconify-icon icon="lucide:atom" style="color: #61dafb; font-size: 18px"></iconify-icon>
+                        React
+                    </div>
+                    <div class="tech-pill" style="bottom: 40px; right: -30px">
+                        <iconify-icon icon="lucide:database" style="color: #336791; font-size: 18px"></iconify-icon>
+                        PostgreSQL
+                    </div>
+                    <div class="tech-pill" style="top: 50%; right: -40px">
+                        <iconify-icon icon="lucide:server" style="color: #3c873a; font-size: 18px"></iconify-icon>
+                        Node.js
+                    </div>
+                    <div class="tech-pill" style="top: 80px; right: -50px">
+                        <iconify-icon icon="lucide:network" style="color: #ff6b6b; font-size: 18px"></iconify-icon>
+                        Réseaux
+                    </div>
+                    <div class="tech-pill" style="bottom: 60px; left: -30px">
+                        <iconify-icon icon="lucide:settings" style="color: #7c5cff; font-size: 18px"></iconify-icon>
+                        IT Support
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tech Stack Strip -->
+        <section class="stack-section">
+            <div class="container">
+                <div class="stack-grid">
+                    <div class="stack-item">
+                        <iconify-icon icon="lucide:code-2" style="font-size: 24px"></iconify-icon>
+                        React
+                    </div>
+                    <div class="stack-item">
+                        <iconify-icon icon="lucide:server" style="font-size: 24px"></iconify-icon>
+                        Node.js
+                    </div>
+                    <div class="stack-item">
+                        <iconify-icon icon="lucide:network" style="font-size: 24px"></iconify-icon>
+                        Réseaux
+                    </div>
+                    <div class="stack-item">
+                        <iconify-icon icon="lucide:database" style="font-size: 24px"></iconify-icon>
+                        PostgreSQL
+                    </div>
+                    <div class="stack-item">
+                        <iconify-icon icon="lucide:settings" style="font-size: 24px"></iconify-icon>
+                        IT Support
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Projects Section -->
+            <section class="projects-section">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Projets Récents</h2>
+                        <p class="section-subtitle">
+                            Une sélection de mes travaux techniques et créatifs.
+                        </p>
+                    </div>
+                    <div class="btn btn-outline">
+                        Voir tout
+                        <iconify-icon icon="lucide:arrow-right" style="font-size: 16px; margin-left: 8px"></iconify-icon>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" onclick="window.open('http://localhost:3000/', '_blank')">
+                        <div class="project-image-container">
+                            <img src="jc.png" class="project-image" alt="Job&Career Platform">
+                        </div>
+                        <div class="project-meta">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">D3.js</span>
+                        </div>
+                        <div class="project-title-row">
+                            <h3 class="project-title">Creation de Job&Career Platform</h3>
+                            <iconify-icon icon="lucide:external-link" style="font-size: 20px; color: var(--muted-foreground)"></iconify-icon>
+                        </div>
+                        <p class="project-desc">
+                            site web pour trouver des emplois et des stages en ligne avec une experience utilisateur optimale.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Skills Section -->
+        <section class="skills-section">
+            <div class="container">
+                <div class="section-header" style="text-align: center; display: block; margin-bottom: 48px">
+                    <h2 class="section-title">Compétences Techniques</h2>
+                    <p class="section-subtitle">
+                        Une vue d'ensemble de mes compétences techniques et créatives.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <iconify-icon icon="lucide:code" style="font-size: 20px; margin-right: 8px"></iconify-icon>
+                            Développement Web
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <iconify-icon icon="lucide:network" style="font-size: 20px; margin-right: 8px"></iconify-icon>
+                            Réseau & Infrastructure
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">3CX</span>
+                            <span class="skill-tag">Cisco Packet Tracer</span>
+                            <span class="skill-tag">Hyper-V</span>
+                            <span class="skill-tag">VMware</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <iconify-icon icon="lucide:brain" style="font-size: 20px; margin-right: 8px"></iconify-icon>
+                            Intelligence Artificielle
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">ChatGPT</span>
+                            <span class="skill-tag">Google Bard</span>
+                            <span class="skill-tag">Gemini IA</span>
+                            <span class="skill-tag">Copilot</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <iconify-icon icon="lucide:palette" style="font-size: 20px; margin-right: 8px"></iconify-icon>
+                            Design & Création
+                        </h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Canva</span>
+                            <span class="skill-tag">Photoshop</span>
+                            <span class="skill-tag">UI/UX Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="exp-section">
+            <div class="container">
+                <div class="section-header" style="text-align: center; display: block; margin-bottom: 48px">
+                    <h2 class="section-title">Parcours Professionnel</h2>
+                </div>
+
+                <div class="exp-container">
+                    <div class="exp-item">
+                        <div class="exp-date">11/2024 - 02/2025</div>
+                        <div class="exp-role">
+                            <h3>Développeur web freelance</h3>
+                            <span class="exp-company">Job & Career</span>
+                            <p class="exp-details">
+                                Création du site officiel de Job & Career, une organisation bénévole engagée
+                                dans l'insertion professionnelle et l'accès à l'emploi.
+                                Développement full stack avec React (frontend) et Node.js (backend).
+                                Utilisation d'outils IA pour améliorer la documentation.
+                                Livraison du site au client pour gestion et déploiement autonome.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-date">11/02/2025 - 30/07/2025</div>
+                        <div class="exp-role">
+                            <h3>Assistant support informatique et réseau</h3>
+                            <span class="exp-company">Voomnet</span>
+                            <p class="exp-details">
+                                Gestionnaire de stock. Assistance à la gestion et maintenance préventive 
+                                et curative du parc informatique. Installation, configuration et mise à jour 
+                                des logiciels et systèmes. Support technique aux utilisateurs : diagnostic 
+                                et résolution des pannes. Contribution à la sécurité du réseau local, gestion 
+                                des comptes et administration réseau.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-date">01/09/2023 - 30/10/2023</div>
+                        <div class="exp-role">
+                            <h3>Stage d'Immersion en Gestion des Outils Informatiques</h3>
+                            <span class="exp-company">Direction Départementale des Sports</span>
+                            <p class="exp-details">
+                                Installation de pilotes et gestion des mises à jour (Word, Excel, PowerPoint).
+                                Maintenance des postes de travail et formation des utilisateurs aux outils
+                                informatiques de base. Saisie de données et enregistrement du courrier entrant.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Contact Section -->
+            <section class="contact-section">
+                <div class="contact-info">
+                    <h2>Prêt à lancer votre<br>prochain projet ?</h2>
+                    <p style="font-size: 18px; color: var(--muted-foreground); line-height: 1.6">
+                        Je suis actuellement disponible pour des missions freelance.
+                        Discutons de vos besoins techniques et trouvons la meilleure
+                        solution.
+                    </p>
+
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="icon-box">
+                                <iconify-icon icon="lucide:mail" style="font-size: 24px"></iconify-icon>
+                            </div>
+                            <span>innocentdjolo43@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box">
+                                <iconify-icon icon="lucide:map-pin" style="font-size: 24px"></iconify-icon>
+                            </div>
+                            <span>Abidjan, côte d'ivoire (Angre chateau)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>Nom complet</label>
+                            <input type="text" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%">Envoyer le message</button>
+                    </form>
+                </div>
+            </section>
+
+            <footer>
+                <div>© 2026 UrielPortfolio. J'aime le code.</div>
+                <div class="social-links">
+                    <iconify-icon icon="lucide:github" style="font-size: 18px" class="social-icon" onclick="window.open('https://github.com/innocentdjolo12-alt', '_blank')"></iconify-icon>
+                    <iconify-icon icon="lucide:linkedin" style="font-size: 18px" class="social-icon" onclick="window.open('https://www.linkedin.com/in/innocent-djolo-361b79263/', '_blank')"></iconify-icon>
+                    <iconify-icon icon="lucide:twitter" style="font-size: 18px" class="social-icon"></iconify-icon>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Conteneur pour les particules en arrière-plan -->
+    <div id="particles-js"></div>
+    
+    <script src="script.js"></script>
+    <script src="effects.js"></script>
+</body>
+</html>
